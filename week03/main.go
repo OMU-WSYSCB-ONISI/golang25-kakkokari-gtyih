@@ -30,12 +30,12 @@ func webfortuneHandler(w http.ResponseWriter, r *http.Request) {
 
 	fortunes := []string{
 		"大吉",
-		"中吉",
 		"吉",
+		"中吉",
 		"凶",
 	}
 
 	rd := randInstance.Intn(len(fortunes))
 
-	fmt.Fprintln(w, "今日の運勢は" + fortunes[rd] + "です")
+	fmt.Fprintln(w, "今の運勢は" + fortunes[rd] + "です")
 }
