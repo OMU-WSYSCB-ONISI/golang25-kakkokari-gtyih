@@ -68,3 +68,6 @@ Desktop.ini
 *.bak
 *.backup
 *.orig
+
+# Week 10 (memo) 生成ファイル
+public/memos.json
